@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: tuusuario/inventrack-frontend:1.0   # <-- reemplaza con tu imagen real
+          image: cheloows/inventrack-frontend:1.2
           ports:
             - containerPort: 80
           resources:

@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: tuusuario/inventrack-backend:1.0   # <-- reemplaza con tu imagen real
+          image: cheloows/inventrack-backend:1.0   # <-- reemplaza con tu imagen real
           ports:
             - containerPort: 4000
           envFrom:
